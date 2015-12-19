@@ -1,3 +1,3 @@
-### Class Journal.
+### DrawSome
 
-###This journal lists a weekly update on our teams progress towards completing the final android project.
+###DrawSome is an awesome interactive drawing app. We are sure you will love it!
